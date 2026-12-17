@@ -1,0 +1,13 @@
+{
+  "waktu": "2026-12-16T15:21:51",
+  "runner": "docker",
+  "python": "3.13.18",
+  "redis_py": "8.2.1",
+  "pymemcache": "4.0.0",
+  "numpy": "2.5.5",
+  "redis_server": "8.6.4",
+  "memcached_server": "1.6.41",
+  "n_records": 100000,
+  "runs": 3,
+  "seed": 42
+}
