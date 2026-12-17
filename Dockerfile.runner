@@ -1,0 +1,5 @@
+# Image kecil untuk menjalankan skrip benchmark DI DALAM jaringan Docker,
+# supaya latensi tidak terpengaruh jalur port Windows -> Docker Desktop.
+FROM python:3.13-slim
+WORKDIR /app
+RUN pip install --no-cache-dir redis==8.2.1 pymemcache==4.0.0 numpy==2.5.5

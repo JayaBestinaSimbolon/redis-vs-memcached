@@ -1,0 +1,5 @@
+redis
+pymemcache
+numpy
+pandas
+matplotlib

@@ -1,0 +1,9 @@
+# Override khusus S5: ubah batas memori data lewat variabel CACHE_MB.
+# Dipakai oleh scripts/run_s5.py, tidak perlu dijalankan manual.
+services:
+  redis:
+    command: >
+      redis-server --save "" --appendonly no
+      --maxmemory ${CACHE_MB:-512}mb --maxmemory-policy allkeys-lru
+  memcached:
+    command: memcached -m ${CACHE_MB:-512} -t 2 -c 1024
